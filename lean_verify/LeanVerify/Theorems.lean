@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms south_korea_sovereign_ai_paused_fail_closed
+#print axioms south_korea_sovereign_ai_bad_sig_fail_closed
+#print axioms south_korea_sovereign_ai_replay_rejected
+#print axioms south_korea_sovereign_ai_exec_preserves_quota
+end LeanVerify
